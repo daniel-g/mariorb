@@ -30,7 +30,7 @@ document.addEventListener('DOMContentLoaded', function () {
       city: 'Cardiff, United Kingdom',
       lat: 51.48, lon: -3.18,
       collaborators: [
-        { name: 'Nicolas Dirr', themes: 'Langevin dynamics, multiplicative noise, covariance, reversibility, coarse-graining' }
+        { name: 'Nicolas Dirr', themes: 'Langevin dynamics, multiplicative noise, covariance, reversibility, coarse-graining, atomic limits, Dean-Kawasaki equation' }
       ]
     },
     {
